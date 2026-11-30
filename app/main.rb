@@ -1,4 +1,7 @@
 require 'logger'
+
+$stdout.sync = true
+
 require_relative 'config'
 require_relative 'octopus'
 require_relative 'price_builder'
