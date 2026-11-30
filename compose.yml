@@ -1,0 +1,17 @@
+services:
+  octopus-collector:
+    build: .
+    environment:
+      - TZ
+      - OCTOPUS_EMAIL
+      - OCTOPUS_PASSWORD
+      - OCTOPUS_ACCOUNT_NUMBER
+      - OCTOPUS_INTERVAL
+      - INFLUX_HOST
+      - INFLUX_SCHEMA
+      - INFLUX_PORT
+      - INFLUX_TOKEN
+      - INFLUX_ORG
+      - INFLUX_BUCKET
+      - INFLUX_MEASUREMENT
+    restart: unless-stopped
